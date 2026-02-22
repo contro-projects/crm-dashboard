@@ -1,0 +1,30 @@
+{
+    "name": "crm-dashboard",
+    "version": "1.0.0",
+    "description": "Salesforce-style CRM Dashboard with AI capabilities",
+    "main": "backend/server.js",
+    "scripts": {
+        "dev": "node --watch backend/server.js",
+        "start": "node backend/server.js",
+        "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend",
+        "seed:templates": "node backend/scripts/seed-templates.js"
+    },
+    "type": "module",
+    "license": "ISC",
+    "dependencies": {
+        "bcryptjs": "^2.4.3",
+        "cookie-parser": "^1.4.6",
+        "cors": "^2.8.6",
+        "csv-parse": "^5.5.6",
+        "dotenv": "^16.6.1",
+        "express": "^4.19.2",
+        "groq-sdk": "^0.37.0",
+        "ioredis": "^5.4.1",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.5.3",
+        "multer": "^1.4.5-lts.1"
+    },
+    "devDependencies": {
+        "@types/bcryptjs": "^2.4.6"
+    }
+}
